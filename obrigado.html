@@ -76,6 +76,9 @@
 // página de origem grava `estudo_origem` no sessionStorage (mesma aba, mesma origem) e
 // esta página roteia por ele. `?e=` cobre o link "já assino", que vem com a origem na URL.
 var ESTUDOS={
+  "tijolo-cota-cdi":{t:"Tijolo, cota ou CDI — imóvel, fundos imobiliários e renda fixa",
+    d:"Doze páginas, 190 meses de dados, oito capitais e a seção que mostra onde este estudo pode estar errado.",
+    csv2:["fipezap-anual.csv","Baixar a base FipeZAP por capital (CSV) →"],semImpressao:true},
   bolao:{t:"Com quantos você divide: o bolão da Mega da Virada",d:"Doze páginas, 2.005 concursos e a seção que mostra onde este estudo pode estar errado."},
   "avista-parcelado":{t:"O desconto tem prazo de validade — à vista ou parcelado sem juros",
     d:"Catorze páginas, 20 anos de CDI e a seção que mostra onde este estudo pode estar errado.",
@@ -128,7 +131,7 @@ var volta="";
 try{volta=sessionStorage.getItem("estudo_volta")||"";}catch(e){}
 if(volta && /^\/[a-z0-9\/._-]*$/i.test(volta)){
   var vl=document.getElementById("volta");
-  vl.href=volta; vl.textContent="← Voltar e gerar o PDF da sua simulação (seus números ficaram)";
+  vl.href=volta; vl.textContent=s&&s.semImpressao?"← Voltar ao simulador (seus números ficaram)":"← Voltar e gerar o PDF da sua simulação (seus números ficaram)";
 }
 // Assinante antigo não recebe e-mail de confirmação.
 if(ja) document.getElementById("confirma").hidden=true;

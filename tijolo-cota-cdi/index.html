@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tijolo, cota ou CDI · Doctor Invest</title>
+<meta name="description" content="O mesmo R$ 1 milhão em imóvel para aluguel, fundos imobiliários e renda fixa, de 2010 a 2026, líquido de inflação, custos e impostos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--azul:#0D1B2A;--ouro:#C9A84C;--conf:#1B3A5C;--marfim:#F7F5F0;--tij:#8C6A3F;--cinza:#6B7480;--linha:#E8E4DA}
+*{box-sizing:border-box}body{margin:0;font-family:"DM Sans",system-ui,sans-serif;background:var(--marfim);color:#22303F;font-size:15px;line-height:1.5}
+header{background:var(--azul);color:var(--marfim);padding:26px 22px 22px}
+header .m{font-size:11px;letter-spacing:.3em;color:var(--ouro);font-weight:700}
+header h1{font-family:"Cormorant Garamond",Georgia,serif;font-size:34px;margin:8px 0 6px;line-height:1.1}
+header p{margin:0;color:#AFBACB;max-width:720px;font-size:14px}
+.in{max-width:1136px;margin:0 auto}
+.sim{display:grid;grid-template-columns:340px 1fr;gap:22px;max-width:1180px;margin:0 auto;padding:0 22px 22px}
+.sim>*{min-width:0}
+@media(max-width:900px){.sim{grid-template-columns:1fr;padding:0 14px 14px}}
+.painel,.card{background:#fff;border:1px solid var(--linha);padding:16px 18px}
+h2{font-family:"Cormorant Garamond",Georgia,serif;font-size:21px;margin:0 0 10px;color:var(--azul)}
+h3{font-size:11px;letter-spacing:.2em;color:#8A7330;margin:18px 0 8px;font-weight:700}
+.presets{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px}
+.presets button{font:inherit;font-size:12.5px;border:1px solid var(--conf);background:#fff;color:var(--conf);padding:6px 10px;cursor:pointer}
+.presets button.on{background:var(--conf);color:#fff}
+.ctl{margin:9px 0}.ctl label{display:flex;justify-content:space-between;font-size:13px;gap:8px}
+.ctl label b{color:var(--azul);white-space:nowrap}.ctl input{width:100%;accent-color:var(--conf);margin:2px 0 0}
+.ctl small{color:var(--cinza);font-size:11.5px;display:block;line-height:1.3}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+@media(max-width:620px){.cards{grid-template-columns:1fr}}
+.card{border-top:3px solid var(--ouro)}.card .r{font-size:11px;letter-spacing:.16em;font-weight:700;color:var(--cinza)}
+.card .v{font-family:"Cormorant Garamond",Georgia,serif;font-size:30px;font-weight:700;color:var(--azul);line-height:1.1;margin:4px 0 2px}
+.card .t{font-size:12.5px;color:var(--cinza)}.card.win{border-top-color:var(--azul);background:#FAF8F3}
+.be{background:var(--azul);color:var(--marfim);padding:18px 20px;margin:14px 0}
+.be .rot{font-size:11px;letter-spacing:.2em;color:var(--ouro);font-weight:700}
+.be .big{font-family:"Cormorant Garamond",Georgia,serif;font-size:36px;font-weight:700;margin:4px 0}
+.be p{margin:4px 0 0;color:#E4E0D6;font-size:13.5px}
+.bloco{background:#fff;border:1px solid var(--linha);padding:16px 18px;margin-top:14px}
+svg{width:100%;height:auto;display:block}
+table{width:100%;border-collapse:collapse;font-size:13.5px}td{padding:6px 4px;border-bottom:1px solid var(--linha)}td:last-child{text-align:right;font-weight:500}
+tr.tot td{border-top:2px solid var(--ouro);font-weight:700;color:var(--azul)}
+footer{max-width:1180px;margin:0 auto;padding:0 22px 30px;font-size:11.5px;color:var(--cinza);line-height:1.5}
+/* Página do estudo: achados + muro, antes do simulador aberto. */
+:root{--cinza:#5D6775}
+h1,h2{text-wrap:balance}
+/* Cormorant traz algarismo antigo por padrão: "1,31" lê como "I,3I". */
+.card .v,.be .big{font-variant-numeric:lining-nums}
+#estudo{max-width:1180px;margin:22px auto;padding:0 22px}
+#estudo .bloco{margin:0;padding:20px 24px}
+#estudo h2{font-size:26px}
+#estudo ol{padding-left:22px;max-width:72ch;line-height:1.6;margin:0}
+#estudo li{margin:10px 0}
+#estudo .nota{font-size:12.5px;color:var(--cinza);line-height:1.5;margin:14px 0 0;max-width:72ch}
+[data-muro]{margin-top:20px;background:var(--marfim);border:1px solid var(--linha);border-top:3px solid var(--ouro);padding:16px 16px 12px}
+[data-muro] p{max-width:70ch;margin:0 0 10px}
+[data-muro] a{color:var(--conf)}
+/* embed.js injeta 5000x2000px enquanto mede o formulário: sem os tetos, ele sai da tela e abre um vão de segundos. */
+[data-muro] iframe{width:100% !important;max-width:560px;max-height:130px;border:0;display:block}
+#simulador-titulo{font-size:28px;max-width:1180px;margin:30px auto 14px;padding:0 22px}
+.presets button{min-height:40px}
+.ctl input{height:28px}
+details{border-top:1px solid var(--linha);margin-top:14px;padding-top:10px}
+summary{cursor:pointer;font-weight:500;color:var(--conf);padding:8px 0}
+button:focus-visible,input:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--conf);outline-offset:3px}
+@media(max-width:900px){#estudo,#simulador-titulo{padding:0 14px}[data-muro]{margin:20px -10px 0;padding:14px 10px 10px}#estudo .bloco{padding:18px 16px}header{padding:24px 16px 20px}}
+@media print{.voltar-indice{display:none}}
+</style>
+<script src="/pixel.js"></script>
+</head><body>
+<header><div class="in"><div class="m">DOCTOR INVEST · ESTUDO</div><h1>Tijolo, cota ou CDI</h1>
+<p>O mesmo R$&nbsp;1&nbsp;milhão em imóvel para aluguel, fundos imobiliários e renda fixa, de 2010 a 2026. O que sobrou no bolso depois da inflação, dos custos e dos impostos.</p></div></header>
+
+<section id="estudo" aria-labelledby="conteudo-titulo"><div class="bloco">
+  <h2 id="conteudo-titulo">O que o estudo encontrou</h2>
+  <ol>
+    <li><b>Em quase dezesseis anos, as três teses terminaram próximas.</b> Líquido de tudo e descontada a inflação, R$&nbsp;1&nbsp;milhão virou R$&nbsp;1,68&nbsp;milhão no imóvel paulistano, R$&nbsp;1,64&nbsp;milhão no CDI e R$&nbsp;1,44&nbsp;milhão nos fundos imobiliários.</li>
+    <li><b>A vantagem do imóvel foi construída entre 2011 e 2014.</b> De dezembro de 2016 a outubro de 2026, o imóvel em São Paulo rendeu 0,9% ao ano acima da inflação, contra 3,1% do CDI e 1,7% dos fundos. Nenhuma das oito capitais do estudo alcançou o CDI.</li>
+    <li><b>O imóvel é o que mais perde entre o anúncio e o bolso.</b> O aluguel anunciado em São Paulo, 6,4% do valor ao ano, vira 3,6% para a pessoa física depois de vacância, administração, manutenção e carnê-leão.</li>
+    <li><b>Os fundos imobiliários não foram o melhor dos dois mundos.</b> Perderam do CDI nas duas janelas longas e chegaram a cair 35% em termos reais. Venceram em 5 das 11 janelas de cinco anos.</li>
+    <li><b>O preço real do apartamento paulistano está 22% abaixo do pico de novembro de 2014.</b> No preço nominal isso não aparece: o mesmo índice subiu todos os anos.</li>
+    <li><b>A resposta útil é um ponto de equilíbrio.</b> Para empatar com uma renda fixa a IPCA&nbsp;+&nbsp;6%, com inflação de 4,5%, um imóvel em São Paulo precisaria valorizar 7,3% ao ano por dez anos. Nos últimos dez, valorizou 3,8% ao ano, também em preço nominal.</li>
+  </ol>
+  <p class="nota">Dados de dezembro de 2010 a outubro de 2026: Índice FipeZAP, IFIX e CDI (B3) e IPCA (IBGE). Rentabilidade passada não garante rentabilidade futura.</p>
+  <div id="receber" data-muro>
+    <p>O simulador está aberto, logo abaixo. O PDF de 12 páginas e as duas bases de dados abrem assim que você deixa o <span style="white-space:nowrap">e-mail</span>.</p>
+    <iframe src="https://subscribe-forms.beehiiv.com/8ca27eaf-531e-4515-b543-c87be91ee692"
+            class="beehiiv-embed" data-test-id="beehiiv-embed" height="130"
+            style="width:100%;border:0;margin-top:8px"
+            frameborder="0" scrolling="no" title="Receber o estudo"></iframe>
+    <script async src="https://subscribe-forms.beehiiv.com/embed.js"></script>
+    <script async src="https://subscribe-forms.beehiiv.com/attribution.js"></script>
+    <script src="/beehiiv-sucesso.js" data-destino="/obrigado.html"></script>
+    <!-- Aviso de consentimento: é o que autoriza a dupla confirmação desligada no form.
+         Não remover sem religar a dupla confirmação. -->
+    <p class="nota">Ao clicar em Receber o estudo, você autoriza receber neste e-mail o estudo e a
+    carta sobre dinheiro para médico. Pode cancelar quando quiser.</p>
+    <p style="font-size:13px;margin-top:10px">Já recebe a newsletter?
+      <a href="../obrigado.html?e=tijolo-cota-cdi&amp;ja=1" data-ja-assina>O estudo está aqui.</a></p>
+  </div>
+</div></section>
+
+<main id="simulador" aria-labelledby="simulador-titulo">
+<h2 id="simulador-titulo">Faça a conta do seu imóvel</h2>
+<div class="sim">
+<div class="painel" id="painel"><h2>Premissas</h2>
+<div class="presets" id="presets"></div>
+<div id="ctls"></div>
+<details><summary>Outras premissas</summary><div id="mais"></div></details></div>
+<div>
+<div class="cards" id="cards"></div>
+<div class="be"><div class="rot">PONTO DE EQUILÍBRIO DO IMÓVEL</div><div class="big" id="be1"></div><p id="be2"></p></div>
+<div class="bloco"><h2>Patrimônio final em reais de hoje, por valorização do imóvel</h2><svg id="g" viewBox="0 0 720 330" role="img" aria-label="Patrimônio final do imóvel conforme a valorização ao ano, contra renda fixa e fundos imobiliários"></svg></div>
+<div class="bloco"><h2>Do aluguel anunciado ao aluguel líquido</h2><table id="dec"></table></div>
+</div></div>
+<p class="voltar-indice" style="text-align:center;margin:28px 16px 24px;font-size:14px;line-height:1.4"><a href="../" style="color:#1B3A5C;font-weight:600;text-decoration:none;border-bottom:1px solid #C9A84C;padding-bottom:2px">← Ver outros estudos</a></p>
+</main>
+<footer><b>Aviso.</b> Simulação determinística com fins exclusivamente informativos e educacionais. Não constitui recomendação de investimento nem consultoria individualizada, nos termos da regulamentação da CVM. Taxas constantes ao longo do período; a realidade oscila. Rentabilidade passada não garante rentabilidade futura. Investimentos envolvem risco, inclusive de perda do capital. Doctor Invest · Hélio Cardoso de Barros, CGA · Dezembro de 2026.</footer>
+
+<script id="motor">
+// Espelho em JavaScript de projecao() do motor.py do estudo. Mudou aqui, rode
+// `node .test/tijolo-cota-cdi-paridade.test.mjs` antes de publicar.
+const PADRAO={capital:1e6,anos:10,ipca:.045,juro_real:.06,ir_rf:.15,fii_dy:.09,fii_valoriz:0,fii_custo:.003,fii_ir_rend:0,ir_fii:.20,
+ yield_bruto:.0644,imovel_valoriz:.045,vacancia:1/24,condo_iptu:.30,adm:.08,manut:.005,ir_aluguel:.275,custo_compra:.04,corretagem:.06,ir_gc:.15};
+const PRESETS={"Referência do estudo":{},"Juro real de 4%":{juro_real:.04},"Juro real de 7%":{juro_real:.07},
+ "Holding (aluguel a 11,33%)":{ir_aluguel:.1133},"Sem administradora":{adm:0},
+ "Parecido com SP 2016–2026":{ipca:.05,juro_real:.041,fii_valoriz:-.016,yield_bruto:.055,imovel_valoriz:.038}};
+function projecao(q){
+  const n=Math.round(q.anos*12),k=q.capital,inf=q.ipca,m=r=>Math.pow(1+r,1/12)-1,d=Math.pow(1+inf,n/12);
+  const cdi_a=(1+q.juro_real)*(1+inf)-1,cdi_m=m(cdi_a);
+  let rf=k*Math.pow(1+cdi_a,n/12); rf-=q.ir_rf*(rf-k);
+  let w=k,base=k;const g=m(q.fii_valoriz);
+  for(let i=0;i<n;i++){const rend=w*q.fii_dy/12*(1-q.fii_ir_rend);w=w*(1+g)*(1-q.fii_custo/12)+rend;base+=rend}
+  const fii=w-q.ir_fii*Math.max(w-base,0);
+  function imovel(val){let v=k/(1+q.custo_compra),cx=0,ap=0;const gi=m(val);
+    for(let i=0;i<n;i++){const alug=v*q.yield_bruto/12,rec=alug*(1-q.vacancia),vac=alug*q.vacancia*q.condo_iptu,adm=rec*q.adm,man=v*q.manut/12;
+      const ir=q.ir_aluguel*Math.max(rec-adm-vac,0),liq=rec-vac-adm-man-ir;cx=cx*(1+cdi_m)+liq;ap+=liq;v*=1+gi}
+    const venda=v*(1-q.corretagem),ir_gc=q.ir_gc*Math.max(venda-k,0)/Math.pow(1.0035,n);
+    return venda-ir_gc+cx-q.ir_rf*Math.max(cx-ap,0)}
+  function be(alvo){let lo=-.2,hi=.4;for(let i=0;i<60;i++){const mid=(lo+hi)/2;if(imovel(mid)<alvo)lo=mid;else hi=mid}return(lo+hi)/2}
+  const yl=q.yield_bruto,rec=yl*(1-q.vacancia),vac=yl*q.vacancia*q.condo_iptu,adm=rec*q.adm,ir=q.ir_aluguel*Math.max(rec-adm-vac,0);
+  return{rf:rf/d,fii:fii/d,imovel:imovel(q.imovel_valoriz)/d,be_rf:be(rf),be_fii:be(fii),yield_liq:rec-vac-adm-q.manut-ir,
+    dec:{bruto:yl,vac:yl-rec+vac,adm,manut:q.manut,ir},curva:v=>imovel(v)/d};
+}
+</script>
+<script>
+const CT=[["Geral"],["capital","Capital inicial",1e5,5e6,5e4,"brl"],["anos","Prazo",3,30,1,"anos"],["ipca","Inflação ao ano",.02,.10,.0025,"pct"],
+ ["Renda fixa"],["juro_real","Juro real ao ano",0,.10,.001,"pct","Acima da inflação. Referência Doctor Invest: 6%"],["ir_rf","IR no resgate",0,.225,.025,"pct"],
+ ["Fundos imobiliários"],["fii_dy","Rendimento distribuído ao ano",.04,.14,.0025,"pct"],["fii_valoriz","Valorização nominal da cota ao ano",-.05,.10,.001,"pct","Desde 2010 a cota média do IFIX ficou perto de zero em reais correntes"],["fii_ir_rend","IR sobre rendimentos",0,.15,.01,"pct","Hoje isentos para pessoa física"],
+ ["Imóvel físico"],["yield_bruto","Aluguel anual / valor do imóvel",.03,.10,.0001,"pct2","FipeZAP out/2026: São Paulo 6,44%; média nacional 6,13%"],["imovel_valoriz","Valorização nominal ao ano",0,.12,.001,"pct"],
+ ["vacancia","Vacância",0,.25,.0025,"pct","1 mês a cada 24 = 4,2%"],["adm","Taxa de administração",0,.12,.01,"pct"],["manut","Manutenção, % do valor ao ano",0,.02,.001,"pct"],
+ ["ir_aluguel","IR sobre o aluguel",0,.275,.0001,"pct2","Carnê-leão 27,5%; holding no lucro presumido cerca de 11,33%"],["custo_compra","Custos de compra (ITBI, registro)",0,.08,.005,"pct"],["corretagem","Corretagem na venda",0,.08,.005,"pct"]];
+let Q={...PADRAO},ativo="Referência do estudo";
+const f={brl:v=>"R$\u00a0"+Math.round(v).toLocaleString("pt-BR"),anos:v=>v+" anos",pct:v=>(v*100).toFixed(1).replace(".",",")+"%",pct2:v=>(v*100).toFixed(2).replace(".",",")+"%"};
+const mi=v=>"R$\u00a0"+(v/1e6).toFixed(2).replace(".",",")+"\u00a0mi";
+// No celular, os cinco que mais mudam a resposta ficam à vista; o resto, em "Outras premissas".
+const PRINCIPAIS=["capital","anos","juro_real","yield_bruto","imovel_valoriz"];
+function monta(){
+  const P=document.getElementById("presets");
+  for(const nome in PRESETS){const b=document.createElement("button");b.type="button";b.textContent=nome;
+    b.onclick=()=>{Q={...PADRAO,...PRESETS[nome]};ativo=nome;mostra()};P.appendChild(b)}
+  let grupo="";
+  for(const c of CT){if(c.length===1){grupo=c[0];continue}
+    const [k,rot,mn,mx,st,fm,dica]=c,d=document.createElement("div"),fixo=PRINCIPAIS.includes(k),C=document.getElementById(fixo?"ctls":"mais");d.className="ctl";
+    if(!fixo&&C.dataset.g!==grupo){const h=document.createElement("h3");h.textContent=grupo.toUpperCase();C.appendChild(h);C.dataset.g=grupo}
+    d.innerHTML=`<label for="s_${k}"><span>${fixo&&k==="imovel_valoriz"?"Valorização do imóvel ao ano":rot}</span><b id="v_${k}"></b></label><input type="range" id="s_${k}" min="${mn}" max="${mx}" step="${st}">`+(dica?`<small>${dica}</small>`:"");
+    d.querySelector("input").oninput=e=>{Q[k]=+e.target.value;ativo="";mostra(k)};
+    C.appendChild(d)}
+  mostra()}
+// Os controles não são recriados: muro.js guarda os campos e os devolve na volta do formulário.
+function mostra(mexido){
+  for(const [k,,,,,fm] of CT.filter(c=>c.length>1)){document.getElementById("v_"+k).textContent=f[fm](Q[k]);if(k!==mexido)document.getElementById("s_"+k).value=Q[k]}
+  document.querySelectorAll("#presets button").forEach(b=>{b.className=b.textContent===ativo?"on":"";b.setAttribute("aria-pressed",b.textContent===ativo)});
+  calc()}
+function calc(){
+  const r=projecao(Q),aa=v=>Math.pow(v/Q.capital,1/Q.anos)-1,sg=v=>(v>=0?"+":"−")+Math.abs(v*100).toFixed(1).replace(".",",")+"%";
+  const it=[["IMÓVEL FÍSICO",r.imovel],["FUNDOS IMOBILIÁRIOS",r.fii],["RENDA FIXA",r.rf]],mx=Math.max(r.imovel,r.fii,r.rf);
+  document.getElementById("cards").innerHTML=it.map(([n,v])=>`<div class="card ${v===mx?"win":""}"><div class="r">${n}</div><div class="v">${mi(v)}</div><div class="t">${sg(aa(v))} real ao ano, líquido</div></div>`).join("");
+  const real=v=>(1+v)/(1+Q.ipca)-1;
+  document.getElementById("be1").textContent=f.pct(r.be_rf)+" ao ano";
+  document.getElementById("be2").innerHTML=`É a valorização nominal que o imóvel precisa manter por ${Q.anos} anos para empatar com a renda fixa (${sg(real(r.be_rf))} acima da inflação). Para empatar com os fundos imobiliários nestas premissas: ${f.pct(r.be_fii)} ao ano. Você supôs ${f.pct(Q.imovel_valoriz)}.`;
+  const d=r.dec,L=(a,b,c)=>`<tr class="${c||""}"><td>${a}</td><td>${b}</td></tr>`,m2=v=>"− "+f.pct2(v);
+  document.getElementById("dec").innerHTML=L("Aluguel anunciado sobre o valor",f.pct2(d.bruto))+L("Vacância e despesas do mês vazio",m2(d.vac))+L("Administração",m2(d.adm))+L("Manutenção",m2(d.manut))+L("Imposto de renda",m2(d.ir))+L("Aluguel líquido",f.pct2(r.yield_liq),"tot");
+  // gráfico
+  const g=document.getElementById("g"),W=Math.max(320,Math.min(720,g.clientWidth||720)),H=330,l=64,rg=16,t=14,b=44,xs=[];g.setAttribute("viewBox",`0 0 ${W} ${H}`);for(let i=0;i<=48;i++)xs.push(i*.0025);
+  const ys=xs.map(r.curva),ymin=Math.min(ys[0],r.rf,r.fii)*.94,ymax=Math.max(ys[48],r.rf,r.fii)*1.04;
+  const X=v=>l+(W-l-rg)*v/.12,Y=v=>t+(H-t-b)*(1-(v-ymin)/(ymax-ymin));let s="";
+  for(let i=0;i<=4;i++){const yv=ymin+(ymax-ymin)*i/4;s+=`<line x1="${l}" x2="${W-rg}" y1="${Y(yv)}" y2="${Y(yv)}" stroke="#E8E4DA"/><text x="${l-6}" y="${Y(yv)+4}" text-anchor="end" font-size="11" fill="#6B7480">${mi(yv)}</text>`}
+  for(let i=0;i<=6;i++){const xv=i*.02;s+=`<text x="${X(xv)}" y="${H-b+16}" text-anchor="middle" font-size="11" fill="#6B7480">${i*2}%</text>`}
+  s+=`<text x="${(l+W-rg)/2}" y="${H-6}" text-anchor="middle" font-size="11.5" fill="#1B3A5C">Valorização nominal do imóvel ao ano</text>`;
+  s+=`<line x1="${X(Q.ipca)}" x2="${X(Q.ipca)}" y1="${t}" y2="${H-b}" stroke="#8A94A6" stroke-dasharray="4 3"/><text x="${X(Q.ipca)+4}" y="${t+11}" font-size="10.5" fill="#6B7480">inflação</text>`;
+  for(const [v,c,n] of [[r.rf,"#1B3A5C","Renda fixa"],[r.fii,"#C9A84C","FIIs"]])s+=`<line x1="${l}" x2="${W-rg}" y1="${Y(v)}" y2="${Y(v)}" stroke="${c}" stroke-width="2.2"/><text x="${W-rg-4}" y="${Y(v)-5}" text-anchor="end" font-size="11.5" font-weight="700" fill="${c}">${n}</text>`;
+  s+=`<polyline fill="none" stroke="#8C6A3F" stroke-width="2.6" points="${xs.map((x,i)=>X(x)+","+Y(ys[i])).join(" ")}"/>`;
+  const cv=Math.min(Math.max(Q.imovel_valoriz,0),.12);s+=`<circle cx="${X(cv)}" cy="${Y(r.curva(cv))}" r="6" fill="#8C6A3F"/><text x="${X(cv)+9}" y="${Y(r.curva(cv))+14}" font-size="11.5" font-weight="700" fill="#8C6A3F">Imóvel</text>`;
+  g.innerHTML=s}
+monta();
+addEventListener("resize",calc);
+</script>
+
+<script>
+// Beacon de funil. Nenhum PII sai daqui (§4.4): só a página e os UTM.
+var live=/drheliobarros\.com\.br$/.test(location.hostname);
+var API="https://webhook.drheliobarros.com.br/api/funnel/events";
+var qs=new URLSearchParams(location.search);
+// UTM sobrevive a navegacao interna e a redirect de formulario. Sem isto o evento de
+// conversao nasce sem fonte e todo lead parece trafego direto. So utm_*, zero PII (4.4).
+function u(k){
+  var v=qs.get(k)||"";
+  try{ if(v){sessionStorage.setItem("u_"+k,v);} else {v=sessionStorage.getItem("u_"+k)||"";} }catch(e){}
+  return v;
+}
+function ev(nome){
+  if(!live) return;
+  var payload=JSON.stringify({
+    event:nome, page:"tijolo-cota-cdi",
+    utm_source:u("utm_source"), utm_medium:u("utm_medium"),
+    utm_campaign:u("utm_campaign"), utm_content:u("utm_content"), lp:u("lp"),
+    ts:new Date().toISOString()
+  });
+  if(navigator.sendBeacon){navigator.sendBeacon(API,new Blob([payload],{type:"application/json"}));}
+  else{fetch(API,{method:"POST",headers:{"Content-Type":"application/json"},body:payload,keepalive:true});}
+}
+ev("view");
+
+// Conta a primeira interação com qualquer controle do simulador.
+var jaSimulou=false;
+function marcarSimulou(e){
+  if(jaSimulou||!e.target.closest("#painel input,#painel button")) return;
+  jaSimulou=true; ev("simulou");
+}
+["input","click"].forEach(function(t){document.addEventListener(t,marcarSimulou,{passive:true});});
+</script>
+
+<script src="../muro.js" data-estudo="tijolo-cota-cdi"></script>
+</body></html>
