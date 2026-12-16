@@ -67,9 +67,9 @@ console.log(`ok — ${defaults} defaults e ${presets} valores de preset dentro d
 
 // Calculado na fonte com python3 -c:
 // import motor as m; c=m.Caso(1.2e6); print(m.melhor(c,"Presumido")["imposto"], m.melhor(c,"Simples")["imposto"])
-// Python: 207276.66428039 e 245966.34135 (base da CBS/IBS sem o ISS desde 18/11/2026). A UI converte CBS 11,3% em 0.113 - 0.001.
+// Python: 205293.51191817 e 245966.34135 (CBS de 10,5%, Resolução do Senado 61/2026, desde 15/12/2026). A UI converte CBS 10,5% em 0.105 - 0.001.
 const headline = { P: 1200000, socios: 1, folha: 0, outros: .15, janela: "2027",
-  equiparacao: false, credito: .5, iss: .02, cbs: .112, ibs: .001 };
-assert.equal(Math.round(M.melhor(headline, "Presumido").imposto), 207277);
+  equiparacao: false, credito: .5, iss: .02, cbs: .104, ibs: .001 };
+assert.equal(Math.round(M.melhor(headline, "Presumido").imposto), 205294);
 assert.equal(Math.round(M.melhor(headline, "Simples").imposto), 245966);
-console.log("ok — referência: Presumido R$ 207277; Simples R$ 245966");
+console.log("ok — referência: Presumido R$ 205294; Simples R$ 245966");
