@@ -11,7 +11,7 @@
     faixaPessoal: 500000,
     pico: { inicio: "2027-01-11", fim: "2027-01-31" },
     raioXFechado: false,
-    whats: { suporte: "551151923850", pessoal: "5511992086907" }
+    whats: { suporte: "551151921273", pessoal: "5511992086907" }
   };
   if (typeof module !== "undefined" && module.exports) module.exports = CONFIG;
   else root.CALC_CONFIG = CONFIG;

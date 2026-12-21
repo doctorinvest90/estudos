@@ -122,7 +122,7 @@ Dois botões no resultado: o do WhatsApp e "Gerar minha conta em PDF". O princip
 
 ## 5. Mensagens prontas do WhatsApp
 
-Geradas pelas funções reais com o caso-base. Pessoal (Hélio, 55 11 99208-6907) quando o investido é de R$ 500 mil ou mais; suporte (55 11 5192-3850) abaixo disso. Fora do pico leva `(calc)` no fim; no pico, `(calc rx)`.
+Geradas pelas funções reais com o caso-base. Pessoal (Hélio, 55 11 99208-6907) quando o investido é de R$ 500 mil ou mais; suporte (55 11 5192-1273) abaixo disso. Fora do pico leva `(calc)` no fim; no pico, `(calc rx)`.
 
 **Pessoal, fora do pico** (R$ 800 mil)
 ```
