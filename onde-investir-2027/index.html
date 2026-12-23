@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Onde investir em 2027 · Doctor Invest</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--azul:#0D1B2A;--ouro:#C9A84C;--conf:#1B3A5C;--marfim:#F7F5F0;--linha:#E3DFD4;
+      --texto:#22303F;--suave:#7A8290;--verde:#4F7A5B;--verm:#A8443C}
+*{box-sizing:border-box}
+body{margin:0;background:var(--marfim);color:var(--texto);
+     font-family:"DM Sans",system-ui,sans-serif;font-size:15px;line-height:1.55}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;margin:0;color:var(--azul)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px 60px}
+header{background:var(--azul);color:var(--marfim);padding:34px 0 30px;margin-bottom:26px}
+header .wrap{padding-bottom:0}
+.marca{font-size:11px;letter-spacing:.32em;color:var(--ouro);font-weight:700}
+header h1{color:var(--marfim);font-size:33px;line-height:1.15;margin:14px 0 8px}
+header p{color:#AFBACB;margin:0;max-width:720px;font-size:14.5px}
+.grid{display:grid;grid-template-columns:380px 1fr;gap:24px;align-items:start}
+.grid>*{min-width:0}
+@media(max-width:900px){.grid{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid var(--linha);border-radius:3px;padding:20px 22px;margin-bottom:18px}
+.card h3{font-size:19px;margin-bottom:4px}
+.card .hint{font-size:12.5px;color:var(--suave);margin:0 0 14px}
+.card .nota{font-size:11.8px;color:var(--suave);line-height:1.5;margin:12px 0 0}
+.presets{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin:4px 0}
+.presets.q{grid-template-columns:repeat(4,1fr)}
+.pbtn{padding:8px 4px;border:1px solid var(--linha);background:#fff;font-family:inherit;font-size:12.5px;
+  cursor:pointer;color:var(--conf);border-radius:2px}
+.pbtn:hover{border-color:var(--ouro)}
+.pbtn.on{background:var(--azul);color:var(--marfim);border-color:var(--azul)}
+.toggle{display:flex;margin:8px 0 4px;border:1px solid var(--linha);border-radius:2px;overflow:hidden}
+.toggle button{flex:1;padding:9px 4px;border:0;background:#fff;font-family:inherit;font-size:12.5px;cursor:pointer;color:var(--conf)}
+.toggle button+button{border-left:1px solid var(--linha)}
+.toggle button.on{background:var(--conf);color:#fff}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:2px 14px}
+.field{margin:9px 0}
+.field label,.lbl{display:block;font-size:12.5px;color:var(--conf);font-weight:500;margin:0 0 5px}
+.iunit{display:flex;align-items:stretch;border:1px solid var(--linha);border-radius:2px;overflow:hidden;background:#fff}
+.iunit input{width:100%;min-width:0;border:0;padding:8px;text-align:right;font-family:inherit;font-size:13.5px;
+  color:var(--azul);background:transparent;font-variant-numeric:tabular-nums}
+.iunit input:focus{outline:none;background:#FAF9F4}
+.iunit span{padding:8px 9px;font-size:11.5px;color:var(--suave);background:#FAF9F6;border-left:1px solid var(--linha);
+  white-space:nowrap;display:flex;align-items:center}
+.iunit span.pre{border-left:0;border-right:1px solid var(--linha)}
+details summary{cursor:pointer;font-size:12.5px;color:var(--conf);font-weight:500;margin-top:10px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--linha);border:1px solid var(--linha);margin-bottom:18px}
+@media(max-width:640px){.kpis{grid-template-columns:repeat(2,1fr)}}
+.kpi{background:#fff;padding:16px 14px;min-width:0}
+.kpi .v{font-family:"Cormorant Garamond",serif;font-size:25px;font-weight:700;color:var(--azul);line-height:1.08;word-break:break-word}
+.kpi .t{font-size:11px;color:var(--suave);margin-top:6px;line-height:1.35}
+.kpi.dark{background:var(--azul)} .kpi.dark .v{color:var(--ouro)} .kpi.dark .t{color:#9AA8BC}
+.leitura{background:#fff;border-left:3px solid var(--ouro);padding:16px 20px;margin-bottom:18px;font-size:14px}
+.leitura p{margin:0 0 .5em}.leitura p:last-child{margin:0}
+table{width:100%;border-collapse:collapse;font-size:13px;background:#fff;border:1px solid var(--linha)}
+th{background:var(--azul);color:var(--marfim);font-weight:500;padding:9px 10px;text-align:right;font-size:12px}
+th:first-child,td:first-child{text-align:left}
+td{padding:8px 10px;text-align:right;border-bottom:1px solid #EFEBE2;font-variant-numeric:tabular-nums}
+tr.alvo td{background:#FAF3DF;font-weight:700;color:var(--azul)}
+td.nao{color:var(--suave)}
+.tabwrap{overflow-x:auto}
+svg text{font-family:"DM Sans",sans-serif}
+footer{border-top:1px solid var(--linha);margin-top:22px;padding-top:18px;font-size:11.2px;color:var(--suave);line-height:1.55}
+footer b{color:var(--conf)}
+
+select{width:100%;border:1px solid var(--linha);border-radius:2px;padding:8px;font-family:inherit;font-size:13.5px;color:var(--azul);background:#fff}
+.barra{height:10px;background:#EFEBE2;border-radius:1px;overflow:hidden}
+.barra i{display:block;height:100%;background:var(--ouro)}
+td.barcell{width:40%}
+
+/* Página do estudo e formulário compartilhado, antes do simulador aberto. */
+:root{--suave:#5D6775}
+h1,h2,h3{text-wrap:balance}
+#estudo{padding-bottom:8px}
+#estudo h2{font-size:24px}
+#estudo ul{padding-left:20px;max-width:70ch;line-height:1.7}
+#estudo li{margin:8px 0}
+[data-muro]{margin-top:22px}
+[data-muro] p{max-width:70ch}
+[data-muro] a{color:var(--conf)}
+/* embed.js injeta width:5000px: manter o formulário dentro da tela no celular. */
+[data-muro] iframe{width:100% !important;max-width:560px;border:0;display:block}
+#simulador-titulo{font-size:26px;margin:0 0 18px}
+.leitura{border-left:0;border-top:2px solid var(--ouro)}
+#captura{margin-top:20px}
+#btn-print{padding:12px 18px;background:var(--azul);color:var(--marfim);border:0;
+  border-radius:3px;font-family:inherit;font-size:14px;cursor:pointer;max-width:100%}
+button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var(--conf);outline-offset:3px}
+#resumo-print{display:none}
+@media(max-width:640px){
+  .card{padding:18px 14px}
+  .grid2{gap:2px 8px}
+  .iunit span{padding:8px 6px}
+  .tabwrap table{font-size:11px}
+  th,td{padding:8px 5px;overflow-wrap:anywhere}
+}
+@page{size:A4;margin:12mm}
+@media print{
+  body{background:#fff;font-size:11px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  header{padding:12px 0;margin-bottom:14px}
+  header p,#estudo,#painel,#captura{display:none}
+  .wrap{padding:0;max-width:none}
+  .grid{display:block}
+  #resumo-print{display:block;margin-bottom:14px}
+  #resumo-print p{margin:5px 0 0}
+  .card,.kpis,.leitura{break-inside:avoid}
+  .card{padding:12px;margin-bottom:12px}
+  .tabwrap{overflow:visible}
+  .kpis{grid-template-columns:repeat(4,1fr)}
+  .kpi{padding:10px}
+  .kpi .v{font-size:21px}
+  footer{font-size:9px}
+}
+</style>
+<script src="/pixel.js"></script>
+</head><body>
+
+<header><div class="wrap">
+  <div class="marca">DOCTOR INVEST · ESTUDO + SIMULADOR</div>
+  <h1>Onde investir em 2027</h1>
+  <p>Toda virada de ano traz uma previsão para a Selic, a inflação e o dólar. Conferimos 24 anos dessas previsões
+    contra o que aconteceu e comparamos com o número de 2027 que já é conhecido hoje: a taxa que o Tesouro paga acima
+    da inflação.</p>
+</div></header>
+
+<section class="wrap" id="estudo" aria-labelledby="conteudo-titulo">
+  <div class="card">
+    <h2 id="conteudo-titulo">O que tem dentro</h2>
+    <ul>
+      <li>O placar das previsões de fim de ano para Selic, inflação e dólar, de 2002 a 2026, contra o realizado</li>
+      <li>O que a taxa de entrada explicou em 405 compras de Tesouro IPCA+ levadas ao vencimento, e em 246 vendidas em um ano</li>
+      <li>Tudo líquido do imposto de renda da pessoa física, com o ponto de empate contra o CDI</li>
+      <li>Três contas para o médico e a seção que mostra onde este estudo pode estar errado</li>
+    </ul>
+    <div style="margin-top:16px" id="receber" data-muro>
+      <p>O simulador está aberto, logo abaixo. O PDF de 14 páginas e a base de dados chegam por e-mail.</p>
+      <iframe src="https://subscribe-forms.beehiiv.com/8ca27eaf-531e-4515-b543-c87be91ee692"
+              class="beehiiv-embed" data-test-id="beehiiv-embed" height="130"
+              style="width:100%;border:0;margin-top:8px"
+              frameborder="0" scrolling="no" title="Receber o estudo"></iframe>
+      <script async src="https://subscribe-forms.beehiiv.com/embed.js"></script>
+      <script async src="https://subscribe-forms.beehiiv.com/attribution.js"></script>
+      <script src="/beehiiv-sucesso.js" data-destino="/obrigado.html"></script>
+      <!-- Aviso de consentimento: é o que autoriza a dupla confirmação desligada no form.
+           Não remover sem religar a dupla confirmação. -->
+      <p class="nota">Ao clicar em Receber o estudo, você autoriza receber neste e-mail o estudo e a
+      carta sobre dinheiro para médico. Pode cancelar quando quiser.</p>
+      <p style="font-size:13px">Já recebe a newsletter?
+        <a href="../obrigado.html?e=onde-investir-2027&amp;ja=1" data-ja-assina>O estudo está aqui.</a></p>
+    </div>
+  </div>
+</section>
+<main class="wrap" id="simulador" aria-labelledby="simulador-titulo">
+<h2 id="simulador-titulo">Faça a conta com o seu cenário</h2>
+<div id="resumo-print"><b>Os números que você informou.</b><p id="resumo-txt"></p></div>
+<div class="grid">
+<div id="painel">
+  <div class="card">
+    <h3>O título</h3>
+    <p class="hint" id="hint_tit"></p>
+    <div class="grid2">
+      <div class="field"><label for="taxa">Juro acima da inflação</label>
+        <div class="iunit"><input type="number" id="taxa" step="0.05" min="0" max="20"><span>% a.a.</span></div></div>
+      <div class="field"><label for="prazo">Prazo até o vencimento</label>
+        <div class="iunit"><input type="number" id="prazo" step="0.25" min="2.1" max="40"><span>anos</span></div></div>
+    </div>
+    <div class="field"><label for="ipca">Inflação média no período</label>
+      <div class="iunit"><input type="number" id="ipca" step="0.25" min="0" max="30" value="4.5"><span>% a.a.</span></div></div>
+  </div>
+
+  <div class="card">
+    <h3>O concorrente: o CDI</h3>
+    <p class="hint">Quanto o CDI rende acima da inflação, na média, até o vencimento. Os botões trazem o que já aconteceu.</p>
+    <div class="presets" id="cdis"></div>
+    <div class="field"><label for="cdireal">Juro real do CDI até o vencimento</label>
+      <div class="iunit"><input type="number" id="cdireal" step="0.1" min="-5" max="20"><span>% a.a.</span></div></div>
+    <details><summary>Se eu vender em 12 meses</summary>
+    <div class="grid2">
+      <div class="field"><label for="saida">Taxa do título daqui a um ano</label>
+        <div class="iunit"><input type="number" id="saida" step="0.1" min="0" max="20"><span>% a.a.</span></div></div>
+      <div class="field"><label for="cdi12">CDI nos 12 meses</label>
+        <div class="iunit"><input type="number" id="cdi12" step="0.1" min="0" max="40"><span>%</span></div></div>
+    </div>
+    <div class="field"><label for="ipca12">Inflação nos 12 meses</label>
+      <div class="iunit"><input type="number" id="ipca12" step="0.1" min="0" max="30"><span>%</span></div></div>
+    <p class="nota">Começa na mediana do Focus para 2027 e no CDI médio entre a Selic de hoje e a do Focus para dezembro.</p>
+    </details>
+    <p class="nota">O simulador não prevê nada. Ele mostra o que cada cenário entrega e onde fica o ponto de empate.</p>
+  </div>
+
+  <div class="card">
+    <h3>O seu aporte</h3>
+    <div class="presets" id="perfis" style="grid-template-columns:1fr 1fr"></div>
+    <div class="grid2">
+      <div class="field"><label for="plantao">Plantão líquido</label>
+        <div class="iunit"><span class="pre">R$</span><input type="number" id="plantao" step="50" min="100"></div></div>
+      <div class="field"><label for="nplant">Plantões a mais por mês</label>
+        <div class="iunit"><input type="number" id="nplant" step="1" min="1" max="30" value="1"></div></div>
+    </div>
+    <div class="field"><label for="patr">Patrimônio investido</label>
+      <div class="iunit"><span class="pre">R$</span><input type="number" id="patr" step="50000" min="10000" value="1000000"></div></div>
+  </div>
+</div>
+
+<div>
+  <div class="kpis">
+    <div class="kpi dark"><div class="v" id="k_real">—</div><div class="t">juro real do título no vencimento, depois do imposto de renda</div></div>
+    <div class="kpi"><div class="v" id="k_emp">—</div><div class="t" id="k_emp_t">—</div></div>
+    <div class="kpi"><div class="v" id="k_dif">—</div><div class="t" id="k_dif_t">—</div></div>
+    <div class="kpi"><div class="v" id="k_ap">—</div><div class="t" id="k_ap_t">—</div></div>
+  </div>
+  <div class="leitura" id="leitura"></div>
+  <div class="card">
+    <h3>Se vender em 12 meses</h3>
+    <p class="hint">Retorno do título em um ano para cada taxa de mercado no dia da venda, depois do imposto, contra o CDI que você informou.</p>
+    <div class="tabwrap"><table id="tab"></table></div>
+    <p class="nota">Título sem cupom. Imposto de 17,5% sobre o ganho em um ano; prejuízo não paga imposto. No vencimento, a alíquota é de 15% acima de dois anos.</p>
+  </div>
+</div>
+</div>
+<div class="card" id="captura">
+  <h2>Leve esta simulação com você</h2>
+  <p class="hint">Gera um PDF com os seus números, os resultados e a tabela. Libera com o mesmo e-mail do estudo, lá em cima, e os números que você informou ficam.</p>
+  <button id="btn-print" type="button">Gerar o PDF da minha simulação</button>
+</div>
+<style>@media print{.voltar-indice{display:none}}</style>
+<p class="voltar-indice" style="text-align:center;margin:28px 16px 24px;font-size:14px;line-height:1.4"><a href="../" style="color:#1B3A5C;font-weight:600;text-decoration:none;border-bottom:1px solid #C9A84C;padding-bottom:2px">← Ver outros estudos</a></p>
+<footer><b>Aviso importante.</b> Ferramenta educacional, com finalidade exclusivamente informativa. Não constitui
+recomendação de investimento, oferta de qualquer ativo nem consultoria individualizada. O simulador faz a conta de um
+título público sem cupom contra o CDI com os números que você digita; não prevê juros, inflação nem preço, e desconsidera
+custódia e outros custos. O título entra como régua do juro real, não como indicação de compra. Rentabilidade passada
+não garante rentabilidade futura. Vender antes do vencimento pode dar prejuízo. Estudo completo: <i>Onde investir em
+2027</i>, <b>Doctor Invest</b>, dezembro de 2026 · Hélio Cardoso de Barros, CGA.</footer>
+</main>
+
+<script id="dados" type="application/json">{"TAXA": 0.07429999999999999, "PRAZO": 8.39, "PRAZO_EXATO": 8.394250513347023, "IPCA12": 0.0538, "VENC": 2035, "DATA": "22/12/2026", "CDI12": 0.1315, "CDIS": [{"nome": "Empate", "real": 0.07429999999999999}, {"nome": "Mediana desde 2000", "real": 0.04}, {"nome": "Últimos 5 anos", "real": 0.075}], "PERFIS": [{"nome": "Clínico", "plantao": 1250.0}, {"nome": "Anestesia", "plantao": 2250.0}]}</script>
+<script id="motor">
+globalThis.MOTOR = function () {
+  var M = {
+    aliquota: function (dias) { return dias <= 180 ? 0.225 : dias <= 360 ? 0.20 : dias <= 720 ? 0.175 : 0.15; },
+    liquido: function (fator, dias) { return fator <= 1 ? fator : 1 + (fator - 1) * (1 - M.aliquota(dias)); },
+    // juro real depois do IR de uma taxa real y levada por `anos`, com inflação ipca
+    realLiquido: function (y, ipca, anos) {
+      var g = Math.pow((1 + y) * (1 + ipca), anos);
+      return Math.pow(1 + (g - 1) * (1 - M.aliquota(anos * 365.25)), 1 / anos) / (1 + ipca) - 1;
+    },
+    empateVencimento: function (y, ipca) { return (1 + y) * (1 + ipca) - 1; },
+    retorno12m: function (y0, anos, ipca, y1) { return (1 + ipca) * Math.pow(1 + y0, anos) / Math.pow(1 + y1, anos - 1) - 1; },
+    empate12m: function (y0, anos, ipca, cdi) { return Math.pow((1 + ipca) * Math.pow(1 + y0, anos) / (1 + cdi), 1 / (anos - 1)) - 1; },
+    patrimonioEmpate: function (aporteMes, pontos) { return 12 * aporteMes / pontos; },
+  };
+  return M;
+};
+</script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById("dados").textContent);
+  var M = MOTOR();
+  var $ = function (id) { return document.getElementById(id); };
+  var fmt = function (v, c) { return v.toLocaleString("pt-BR", { minimumFractionDigits: c, maximumFractionDigits: c }); };
+  var pct = function (v, c) { return fmt(v * 100, c === undefined ? 2 : c).replace("-", "−") + "%"; };
+  var brl = function (v) { return "R$ " + fmt(v, 0); };
+  var num = function (id, piso) { var v = parseFloat($(id).value); return isFinite(v) ? Math.max(v, piso) : piso; };
+
+  $("taxa").value = (D.TAXA * 100).toFixed(2); $("prazo").value = D.PRAZO.toFixed(2); $("ipca12").value = (D.IPCA12 * 100).toFixed(2);
+  $("saida").value = (D.TAXA * 100).toFixed(2); $("cdi12").value = (D.CDI12 * 100).toFixed(2);
+  $("hint_tit").textContent = "Começa no Tesouro IPCA+ sem cupom de " + D.VENC + ", como estava em " + D.DATA + ". Troque pela taxa do dia.";
+  function grupo(box, itens, aplica) {
+    itens.forEach(function (it, i) {
+      var b = document.createElement("button");
+      b.className = "pbtn" + (i === 0 ? " on" : ""); b.textContent = it.nome;
+      b.onclick = function () {
+        [].forEach.call($(box).children, function (x) { x.classList.remove("on"); });
+        b.classList.add("on"); aplica(it); calc();
+      };
+      $(box).appendChild(b);
+    });
+    aplica(itens[0]);
+  }
+  grupo("cdis", D.CDIS, function (c) { $("cdireal").value = (c.real * 100).toFixed(2); });
+  grupo("perfis", D.PERFIS, function (p) { $("plantao").value = p.plantao; });
+
+  function calc() {
+    // enquanto o prazo for o de partida, usa o valor exato do motor (o campo mostra duas casas)
+    var y = num("taxa", 0) / 100, T = $("prazo").value === D.PRAZO.toFixed(2) ? D.PRAZO_EXATO : Math.max(num("prazo", 2.1), 2.1), i = num("ipca", 0) / 100;
+    var r = num("cdireal", -5) / 100, y1 = num("saida", 0) / 100, c12 = num("cdi12", 0) / 100, i12 = num("ipca12", 0) / 100;
+    var tit = M.realLiquido(y, i, T), cdi = M.realLiquido(r, i, T), dif = tit - cdi;
+    $("k_real").textContent = pct(tit);
+    $("k_emp").textContent = pct(M.empateVencimento(y, i), 1);
+    $("k_emp_t").textContent = "CDI médio ao ano, até o vencimento, que empata com o título";
+    $("k_dif").textContent = (dif >= 0 ? "+" : "−") + fmt(Math.abs(dif) * 100, 2);
+    $("k_dif_t").textContent = "pontos por ano do título sobre o CDI do seu cenário, depois do imposto";
+    var pl = num("plantao", 100), n = num("nplant", 1), patr = num("patr", 10000), ap = 12 * pl * n;
+    $("k_ap").textContent = fmt(100 * ap / patr, 2);
+    $("k_ap_t").textContent = "pontos de retorno ao ano que " + brl(ap) + " de aporte extra valem no seu patrimônio";
+    var r12 = M.retorno12m(y, T, i12, y1), l12 = M.liquido(1 + r12, 365) - 1, lc = M.liquido(1 + c12, 365) - 1;
+    $("leitura").innerHTML =
+      "<p>Levado ao vencimento, o título entrega <b>" + pct(tit) + " ao ano acima da inflação</b> depois do imposto. " +
+      "O CDI do seu cenário entrega " + pct(cdi) + ". " + (Math.abs(dif) < 0.00005 ? "Os dois empatam." :
+        "O " + (dif > 0 ? "título" : "CDI") + " fica <b>" + fmt(Math.abs(dif) * 100, 2) + " ponto por ano</b> à frente.") + "</p>" +
+      "<p>O CDI só ganha se render mais de " + pct(y) + " acima da inflação, na média, por " + fmt(T, 1) + " anos.</p>" +
+      "<p>Vendido em um ano com a taxa a " + pct(y1) + ", o título rende " + pct(l12, 1) + " líquidos, contra " + pct(lc, 1) +
+      " do CDI. O empate fica na taxa de " + pct(M.empate12m(y, T, i12, c12)) + ".</p>" +
+      "<p>" + (n === 1 ? "Um plantão a mais por mês vale" : fmt(n, 0) + " plantões a mais por mês valem") + " o mesmo que um ponto de retorno ao ano sobre " +
+      brl(M.patrimonioEmpate(pl * n, 0.01)) + ".</p>";
+    $("tab").innerHTML = "<tr><th>Taxa no dia da venda</th><th>Título, líquido</th><th>CDI, líquido</th><th>Diferença</th></tr>" +
+      [-2, -1, 0, 1, 2].map(function (d) {
+        var ys = Math.max(y + d / 100, 0), t = M.liquido(1 + M.retorno12m(y, T, i12, ys), 365) - 1;
+        return "<tr" + (d === 0 ? " class=\"alvo\"" : "") + "><td>" + pct(ys) + (d === 0 ? " (igual à de hoje)" : "") + "</td><td>" +
+          pct(t, 1) + "</td><td>" + pct(lc, 1) + "</td><td>" + (t - lc >= 0 ? "+" : "−") + fmt(Math.abs(t - lc) * 100, 1) + "</td></tr>";
+      }).join("");
+  }
+  ["taxa", "prazo", "ipca", "cdireal", "saida", "cdi12", "ipca12", "plantao", "nplant", "patr"].forEach(function (id) {
+    $(id).addEventListener("input", calc);
+  });
+  calc();
+})();
+</script>
+<script>
+// Resumo impresso: o painel some no PDF, então os números que a pessoa informou vão por extenso.
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  function resumo() {
+    $("resumo-txt").textContent = "Título a IPCA + " + $("taxa").value + "% ao ano, " + $("prazo").value +
+      " anos até o vencimento; inflação média de " + $("ipca").value + "% ao ano; juro real do CDI de " + $("cdireal").value +
+      "% ao ano. Venda em 12 meses: taxa de " + $("saida").value + "%, CDI de " + $("cdi12").value + "% e inflação de " + $("ipca12").value + "%. Plantão líquido de R$ " +
+      $("plantao").value + ", " + $("nplant").value + " a mais por mês; patrimônio de R$ " + $("patr").value + ".";
+  }
+  $("btn-print").onclick = function () { resumo(); window.print(); };
+  window.addEventListener("beforeprint", resumo);
+})();
+</script>
+<script>
+// Beacon de funil. Nenhum PII sai daqui (§4.4): só a página e os UTM.
+var live=/drheliobarros\.com\.br$/.test(location.hostname);
+var API="https://webhook.drheliobarros.com.br/api/funnel/events";
+var qs=new URLSearchParams(location.search);
+// UTM sobrevive a navegacao interna e a redirect de formulario. Sem isto o evento de
+// conversao nasce sem fonte e todo lead parece trafego direto. So utm_*, zero PII (4.4).
+function u(k){
+  var v=qs.get(k)||"";
+  try{ if(v){sessionStorage.setItem("u_"+k,v);} else {v=sessionStorage.getItem("u_"+k)||"";} }catch(e){}
+  return v;
+}
+function ev(nome){
+  if(!live) return;
+  var payload=JSON.stringify({
+    event:nome, page:"onde-investir-2027",
+    utm_source:u("utm_source"), utm_medium:u("utm_medium"),
+    utm_campaign:u("utm_campaign"), utm_content:u("utm_content"), lp:u("lp"),
+    ts:new Date().toISOString()
+  });
+  if(navigator.sendBeacon){navigator.sendBeacon(API,new Blob([payload],{type:"application/json"}));}
+  else{fetch(API,{method:"POST",headers:{"Content-Type":"application/json"},body:payload,keepalive:true});}
+}
+ev("view");
+
+// Conta a primeira interação com qualquer controle do simulador.
+var jaSimulou=false;
+function marcarSimulou(e){
+  if(jaSimulou||!e.target.closest("#painel input,#painel button,#painel select")) return;
+  jaSimulou=true; ev("simulou");
+}
+["input","click"].forEach(function(t){document.addEventListener(t,marcarSimulou,{passive:true});});
+</script>
+
+<script src="../muro.js" data-estudo="onde-investir-2027"></script>
+</body></html>
